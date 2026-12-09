@@ -11,8 +11,13 @@ const config = defineConfig({
                 outputDir: '.',
                 minimal: true,
             }
-        ]
-    ]
+        ],
+        ['html', {
+            open: 'on-failure',
+            outputFolder: './artifacts/playwright-report',
+        }],
+        
+    ],
 });
 
 export default config;
