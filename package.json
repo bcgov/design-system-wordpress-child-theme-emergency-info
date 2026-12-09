@@ -24,7 +24,7 @@
   },
   "engines": {
     "npm": ">=10.7.0",
-    "node": ">=20.19.4 <21.0.0"
+    "node": ">=26.0 <27.0.0"
   },
   "main": "index.js",
   "dependencies": {
@@ -34,10 +34,9 @@
   "devDependencies": {
     "@bcgov/wordpress-eslint": "git+https://github.com/bcgov/wordpress-eslint.git#semver:1.x",
     "@bcgov/wordpress-stylelintrc": "git+https://github.com/bcgov/wordpress-stylelintrc.git#semver:1.x",
-    "@playwright/test": "1.56.1",
     "@wordpress/e2e-test-utils-playwright": "^1.35.0",
-    "@wordpress/env": "^10.36.0",
-    "@wordpress/scripts": "^30.20.0",
+    "@wordpress/env": "^12.3.0",
+    "@wordpress/scripts": "^31.8.0",
     "js-beautify": "^1.15.4",
     "playwright-ctrf-json-reporter": "^0.0.27"
   },
@@ -56,7 +55,7 @@
     "packages-update": "wp-scripts packages-update",
     "start": "wp-scripts start --output-path=dist",
     "test:e2e": "wp-scripts test-e2e --passWithNoTests",
-    "test:screenshot": "npx playwright test",
+    "test:screenshot": "wp-scripts test-playwright",
     "test:screenshot:update": "npx playwright test --update-snapshots",
     "test:unit": "wp-scripts test-unit-js --passWithNoTests",
     "test": "npm run test:unit",
