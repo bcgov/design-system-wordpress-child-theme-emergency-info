@@ -1,8 +1,8 @@
 {
   "reportFormat": "CTRF",
   "specVersion": "0.0.0",
-  "reportId": "dd3987e6-50bf-41eb-b4e6-2035b3a8b00e",
-  "timestamp": "2026-12-09T21:59:20.385Z",
+  "reportId": "8f693dd5-5fab-42ef-9716-d075d39d06b5",
+  "timestamp": "2026-12-09T22:35:02.003Z",
   "generatedBy": "playwright-ctrf-json-reporter",
   "results": {
     "tool": {
@@ -15,205 +15,205 @@
       "pending": 0,
       "skipped": 0,
       "other": 0,
-      "start": 1796853560788,
-      "stop": 1796853680577,
+      "start": 1796855706842,
+      "stop": 1796855826463,
       "suites": 0
     },
     "tests": [
       {
         "name": "amber-alert",
         "status": "passed",
-        "duration": 3102
+        "duration": 3964
       },
       {
         "name": "bcgov-logo-dark",
         "status": "passed",
-        "duration": 2627
+        "duration": 2758
       },
       {
         "name": "disease-outbreak",
         "status": "passed",
-        "duration": 2992
+        "duration": 2858
       },
       {
         "name": "earthquake-catastrophic",
         "status": "passed",
-        "duration": 3028
+        "duration": 3051
       },
       {
         "name": "earthquake-minor",
         "status": "passed",
-        "duration": 2838
+        "duration": 2872
       },
       {
         "name": "emergency-alert",
         "status": "passed",
-        "duration": 2707
+        "duration": 2937
       },
       {
         "name": "event-header",
         "status": "passed",
-        "duration": 2711
+        "duration": 2702
       },
       {
         "name": "extreme-cold-warning",
         "status": "passed",
-        "duration": 3112
+        "duration": 3328
       },
       {
         "name": "extreme-heat-emergency",
         "status": "passed",
-        "duration": 3252
+        "duration": 3173
       },
       {
         "name": "extreme-heat",
         "status": "passed",
-        "duration": 3111
+        "duration": 3033
       },
       {
         "name": "flood-aggregated",
         "status": "passed",
-        "duration": 3429
+        "duration": 3362
       },
       {
         "name": "flood-coastal-emergency",
         "status": "passed",
-        "duration": 2801
+        "duration": 2749
       },
       {
         "name": "flood-evacuation",
         "status": "passed",
-        "duration": 3136
+        "duration": 3037
       },
       {
         "name": "flood-watch-warning",
         "status": "passed",
-        "duration": 2950
+        "duration": 2966
       },
       {
         "name": "footer",
         "status": "passed",
-        "duration": 2622
+        "duration": 2629
       },
       {
         "name": "front-page-cover",
         "status": "passed",
-        "duration": 2609
+        "duration": 2735
       },
       {
         "name": "generic-emergency",
         "status": "passed",
-        "duration": 3094
+        "duration": 3048
       },
       {
         "name": "hazardous-material-spill",
         "status": "passed",
-        "duration": 3153
+        "duration": 3099
       },
       {
         "name": "landslide",
         "status": "passed",
-        "duration": 3004
+        "duration": 3023
       },
       {
         "name": "page-about-us",
         "status": "passed",
-        "duration": 2781
+        "duration": 2724
       },
       {
         "name": "page-resources-local-authorities-first-nations",
         "status": "passed",
-        "duration": 2873
+        "duration": 2900
       },
       {
         "name": "page-resources-residents-visitors",
         "status": "passed",
-        "duration": 2858
+        "duration": 2849
       },
       {
         "name": "page-social-media-collection-notice",
         "status": "passed",
-        "duration": 2752
+        "duration": 2673
       },
       {
         "name": "page-territorial-acknowledgement",
         "status": "passed",
-        "duration": 2678
+        "duration": 2655
       },
       {
         "name": "power-outage",
         "status": "passed",
-        "duration": 3150
+        "duration": 2873
       },
       {
         "name": "police-incident",
         "status": "passed",
-        "duration": 3068
+        "duration": 2946
       },
       {
         "name": "severe-drought",
         "status": "passed",
-        "duration": 2928
+        "duration": 2891
       },
       {
         "name": "severe-weather-emergency",
         "status": "passed",
-        "duration": 3061
+        "duration": 3051
       },
       {
         "name": "special-public-avalanche-warning",
         "status": "passed",
-        "duration": 2970
+        "duration": 2897
       },
       {
         "name": "state-of-provincial-emergency",
         "status": "passed",
-        "duration": 3062
+        "duration": 2852
       },
       {
         "name": "taxonomy-hazard_type",
         "status": "passed",
-        "duration": 2722
+        "duration": 2644
       },
       {
         "name": "tornado",
         "status": "passed",
-        "duration": 3206
+        "duration": 3039
       },
       {
         "name": "tsunami-catastrophic",
         "status": "passed",
-        "duration": 3842
+        "duration": 3608
       },
       {
         "name": "tsunami",
         "status": "passed",
-        "duration": 3774
+        "duration": 3432
       },
       {
         "name": "volcano",
         "status": "passed",
-        "duration": 3175
+        "duration": 3275
       },
       {
         "name": "wildfire-aggregated",
         "status": "passed",
-        "duration": 3678
+        "duration": 4229
       },
       {
         "name": "wildfire-evacuation",
         "status": "passed",
-        "duration": 3145
+        "duration": 3197
       },
       {
         "name": "wildfire-provincial",
         "status": "passed",
-        "duration": 3505
+        "duration": 3338
       },
       {
         "name": "wildfire-regional",
         "status": "passed",
-        "duration": 3572
+        "duration": 3335
       }
     ]
   }
