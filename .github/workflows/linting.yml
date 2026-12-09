@@ -7,3 +7,5 @@ on:
 jobs:
   trigger:
     uses: bcgov/des-git-workflows/.github/workflows/linting.yml@1.2.0
+    with: 
+      node_version: '26'
