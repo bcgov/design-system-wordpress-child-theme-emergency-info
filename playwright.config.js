@@ -19,5 +19,5 @@ const config = defineConfig({
         
     ],
 });
-console.log()
+
 export default config;

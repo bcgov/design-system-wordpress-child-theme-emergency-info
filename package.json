@@ -55,8 +55,8 @@
     "packages-update": "wp-scripts packages-update",
     "start": "wp-scripts start --output-path=dist",
     "test:e2e": "wp-scripts test-e2e --passWithNoTests",
-    "test:screenshot": "wp-scripts test-playwright",
-    "test:screenshot:update": "npx playwright test --update-snapshots",
+    "test:screenshot": "wp-scripts test-playwright --update-snapshots none",
+    "test:screenshot:update": "wp-scripts test-playwright  --update-snapshots",
     "test:unit": "wp-scripts test-unit-js --passWithNoTests",
     "test": "npm run test:unit",
     "wp-env": "wp-env"
