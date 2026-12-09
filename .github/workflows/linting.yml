@@ -6,6 +6,6 @@ on:
   workflow_dispatch:
 jobs:
   trigger:
-    uses: bcgov/des-git-workflows/.github/workflows/linting.yml@1.2.0
+    uses: bcgov/des-git-workflows/.github/workflows/linting.yml@ci/dswp-1484-node-v26
     with: 
       node_version: '26'
